@@ -1,6 +1,6 @@
 {
   "name": "gmao-gmail-sans-releves",
-  "version": "0.73.0",
+  "version": "0.77.0",
   "private": true,
   "engines": {
     "node": ">=22.13.0"
@@ -14,7 +14,7 @@
     "db:generate": "drizzle-kit generate",
     "check": "tsc --noEmit",
     "db:init": "node scripts/init-local-db.mjs",
-    "test": "node tests/blank-install.mjs && node tests/gmail-mail.mjs && node tests/google-callback.mjs && node tests/account-mail.mjs && node tests/account-ui.mjs && node tests/intervention-ui.mjs && node tests/planning-ui.mjs && node tests/site-ui.mjs && node tests/stock-orders-ui.mjs && node tests/machine-order.mjs && node tests/overlay-dismissal.mjs && node tests/reference-search.mjs && node tests/reference-combobox.mjs && node tests/stock-filter.mjs && node tests/planning-quote-parts.mjs && node tests/machine-documents-batch.mjs && node tests/machine-planning-ui.mjs && node tests/maintenance-cost-ui.mjs && node tests/quote-import.mjs && node tests/quote-import-ui.mjs"
+    "test": "node tests/blank-install.mjs && node tests/gmail-mail.mjs && node tests/google-callback.mjs && node tests/account-mail.mjs && node tests/account-ui.mjs && node tests/intervention-ui.mjs && node tests/planning-ui.mjs && node tests/site-ui.mjs && node tests/stock-orders-ui.mjs && node tests/machine-order.mjs && node tests/overlay-dismissal.mjs && node tests/reference-search.mjs && node tests/reference-combobox.mjs && node tests/stock-filter.mjs && node tests/planning-quote-parts.mjs && node tests/machine-documents-batch.mjs && node tests/machine-planning-ui.mjs && node tests/maintenance-cost-ui.mjs && node tests/quote-import.mjs && node tests/quote-import-ui.mjs && node tests/discounts.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",

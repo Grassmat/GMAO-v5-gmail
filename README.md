@@ -1,5 +1,5 @@
 # GMAO vierge — Gmail
-Version du 2 novembre 2026, issue des fonctionnalités de la version 73.
+Version du 2 novembre 2026, issue des fonctionnalités de la version 77.
 Module Relevés non inclus : aucune rubrique, configuration ni route API de relevés dans cette édition.
 
 Code source complet, sans sites, machines, références, rapports, devis, plannings, comptes métier, pièces jointes, logo d'entreprise ni configuration/secret mail réels.
